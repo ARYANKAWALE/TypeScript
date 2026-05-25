@@ -8,5 +8,5 @@ channelname = "world";
 
 let number:boolean;
 
-// TypeAnnotation:a way to explicitly specify the data type of a variable, function parameter, or return value
+// TypeAnnotation: A way to explicitly specify the data type of a variable, function parameter, or return value
 // Inference:Type inference is TypeScript’s ability to "guess" the type of a variable based on the value you provide
